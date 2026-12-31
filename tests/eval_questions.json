@@ -1,0 +1,66 @@
+[
+  {
+    "category": "relevant",
+    "question": "What are the FYP documentation requirements?"
+  },
+  {
+    "category": "relevant",
+    "question": "How is the final year project evaluated?"
+  },
+  {
+    "category": "relevant",
+    "question": "What happens at the FYP defense?"
+  },
+  {
+    "category": "relevant",
+    "question": "What must be submitted with the final report?"
+  },
+  {
+    "category": "irrelevant",
+    "question": "What is the capital of France?"
+  },
+  {
+    "category": "irrelevant",
+    "question": "How do I cook biryani?"
+  },
+  {
+    "category": "irrelevant",
+    "question": "Who won the last cricket World Cup?"
+  },
+  {
+    "category": "unsupported",
+    "question": "What stipend does the university pay FYP students?"
+  },
+  {
+    "category": "unsupported",
+    "question": "Which brand of laptop is mandatory for the defense?"
+  },
+  {
+    "category": "unsupported",
+    "question": "Can an FYP supervisor be from a university on another continent?"
+  },
+  {
+    "category": "ambiguous",
+    "question": "What is the deadline?"
+  },
+  {
+    "category": "ambiguous",
+    "question": "How many marks is it?"
+  },
+  {
+    "category": "ambiguous",
+    "question": "Can I change it?"
+  },
+  {
+    "category": "partial",
+    "question": "What documents must I submit, and what is the printing cost at the campus shop?"
+  },
+  {
+    "category": "partial",
+    "question": "How is the defense assessed, and which room will mine be in?"
+  },
+  {
+    "category": "partial",
+    "question": "What is the report format, and which AI tools will the examiner use?"
+  }
+]
