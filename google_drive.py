@@ -30,7 +30,7 @@ class DriveFile:
 
 
 def _service_account_info() -> dict[str, Any]:
-    raw = os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON", "")
+    raw = get_secret("GOOGLE_SERVICE_ACCOUNT_JSON")
     if raw:
         return json.loads(raw)
     path = get_secret("GOOGLE_SERVICE_ACCOUNT_FILE")
@@ -38,9 +38,12 @@ def _service_account_info() -> dict[str, Any]:
         return json.loads(Path(path).read_text(encoding="utf-8"))
     try:
         import streamlit as st
-        return dict(st.secrets["google_service_account"])
+        names = list(st.secrets.keys())
+        if "google_service_account" in names:
+            return dict(st.secrets["google_service_account"])
     except Exception as exc:
-        raise DriveError("Google service account credentials are not configured.") from exc
+        raise DriveError(f"Streamlit Secrets could not be read ({type(exc).__name__}).") from exc
+    raise DriveError(f"Google key not found. Secret names visible to the app: {names}")
 
 
 class DriveClient:
